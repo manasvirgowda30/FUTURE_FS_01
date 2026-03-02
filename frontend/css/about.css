@@ -1,0 +1,57 @@
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    text-align: center;
+    padding: 40px;
+}
+
+.about-container {
+    max-width: 800px;
+}
+
+/* Heading */
+.about-container h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #ff7a30;
+}
+
+/* Intro Text */
+.about-intro {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    color: #ddd;
+}
+
+/* Skills Section */
+.skills-section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #ff7a30;
+}
+
+/* Skill Tags */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-container span {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skills-container span:hover {
+    background: #ff7a30;
+    color: white;
+    transform: scale(1.05);
+}
